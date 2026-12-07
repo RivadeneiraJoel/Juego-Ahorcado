@@ -1,0 +1,34 @@
+letras_adivinadas = []
+intentos = 6
+palabra_secreta = input("Ingrese la palabra secreta: ")
+ 
+while intentos > 0:
+    Terminar_Juego = True
+    letra = input("Adivina una letra: ")
+ 
+    if letra in palabra_secreta:
+        print("Letra correcta")
+        letras_adivinadas.append(letra)
+    else:
+        intentos = intentos - 1
+        print("Letra incorrecta")
+        print("Intentos restantes:", intentos)
+ 
+ 
+    for i in palabra_secreta:
+        if i in letras_adivinadas:
+            print(i, end=" ")
+        else:
+            print("_", end=" ")
+            Terminar_Juego = False
+ 
+    if Terminar_Juego == True:
+        print("¡Ganaste!")
+        break
+ 
+ 
+#############################################################
+ 
+if intentos == 0:
+    print("Perdiste. La palabra era:", palabra_secreta)
+tiene menú contextual
