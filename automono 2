@@ -31,4 +31,3 @@ while intentos > 0:
  
 if intentos == 0:
     print("Perdiste. La palabra era:", palabra_secreta)
-tiene menú contextual
